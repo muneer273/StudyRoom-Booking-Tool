@@ -1,0 +1,33 @@
+# Build files
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# React and Node.js
+node_modules/
+dist/
+
+# Logs
+[Ll]ogs/
+*.log
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.user
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Exam document
+ITPE3200-Eksamen.pdf

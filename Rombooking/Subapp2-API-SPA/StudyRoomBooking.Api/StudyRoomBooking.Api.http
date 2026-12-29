@@ -1,0 +1,14 @@
+### Manual API checks (VS Code REST Client / Rider / Visual Studio)
+@api = http://localhost:5090
+
+### Login as a student (copy "token" from the response)
+POST {{api}}/api/auth/login
+Content-Type: application/json
+
+{ "email": "ingrid@studyroom.no", "password": "Student1234" }
+
+### Filtered list
+GET {{api}}/api/sessions?search=itpe&onlyAvailable=true
+
+### Rooms
+GET {{api}}/api/rooms
